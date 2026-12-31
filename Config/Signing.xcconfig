@@ -1,0 +1,3 @@
+// Build the simulator with this example. Override both values locally for your own iPhone.
+XUYU_BUNDLE = org.example.Xuyu
+#include? "Signing.local.xcconfig"

@@ -1,0 +1,45 @@
+# Derived products and machine state
+.build/
+.swiftpm/
+dist/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+.DS_Store
+__pycache__/
+*.log
+Assets/AppIcon.icns
+*.app/
+*.ipa
+*.dSYM/
+*.xcarchive/
+*.zip
+*.dmg
+*.shortcut
+
+# Local signing, credentials, and devices
+Config/Signing.local.xcconfig
+.env
+.env.*
+*.mobileprovision
+*.provisionprofile
+*.cer
+*.p12
+*.pem
+*.p8
+*.key
+*.keychain*
+
+# Personal activity, location and transfer files
+*.json
+!Assets/**/Contents.json
+*.csv
+*.gpx
+inbox.txt
+today.txt
+*.sqlite*
+*.db
+*.bak
+*.xcresult/
+*.xctestrun
+Docs/验收记录.md

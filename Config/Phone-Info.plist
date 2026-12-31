@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>zh-Hans</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>CFBundleDisplayName</key>
+	<string>须臾</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key>
+		<false/>
+	</dict>
+	<key>UILaunchScreen</key>
+	<dict/>
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_xuyu-time._tcp</string>
+	</array>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>启用附近同步后，在局域网内发现自己的 Mac 并直接交换时间记录。</string>
+	<key>NSCameraUsageDescription</key>
+	<string>仅在你点扫描配对码时，用相机读取个人 Mac 上显示的须臾配对码。</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>com.bephdwyq.xuyu.activity</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>xuyu</string>
+			</array>
+		</dict>
+	</array>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>你点「设为当前位置」时，用一次定位保存家或公司的位置。坐标仅保存在本机。</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>开启后，在离开或到达家和公司时生成待确认的通勤建议。不会保存沿途轨迹，也不会自动改动你的时间线。</string>
+</dict>
+</plist>

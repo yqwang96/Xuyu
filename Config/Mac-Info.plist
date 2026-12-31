@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key><string>须臾</string>
+    <key>CFBundleDisplayName</key><string>须臾</string>
+    <key>CFBundleIdentifier</key><string>com.bephdwyq.Xuyu.mac</string>
+    <key>CFBundleExecutable</key><string>XuyuMac</string>
+    <key>CFBundleIconFile</key><string>AppIcon</string>
+    <key>CFBundleDevelopmentRegion</key><string>zh-Hans</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>1.2.6</string>
+    <key>CFBundleVersion</key><string>9</string>
+    <key>LSMinimumSystemVersion</key><string>14.0</string>
+    <key>LSUIElement</key><true/>
+    <key>NSBonjourServices</key><array><string>_xuyu-time._tcp</string></array>
+    <key>NSLocalNetworkUsageDescription</key><string>启用附近同步后，与已配对的 iPhone 在本地网络中直接合并时间记录。</string>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSPrincipalClass</key><string>NSApplication</string>
+</dict>
+</plist>

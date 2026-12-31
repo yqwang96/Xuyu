@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>须臾 · 使用与连接</title>
+<style>
+:root{color-scheme:light;--ink:#1d3632;--muted:#586c66;--line:#d9e0d8;--accent:#106953;--paper:#f7f7f1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0 auto;padding:26px clamp(18px,5vw,55px) 48px;max-width:990px;background:var(--paper);color:var(--ink);font:16px/1.8 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+a{color:var(--accent);text-underline-offset:4px}nav,.row{display:flex;gap:12px 25px;flex-wrap:wrap;align-items:center}nav{border-bottom:1px solid var(--line);padding-bottom:16px;font-size:14px}nav a{text-decoration:none}nav strong{margin-right:auto;font-weight:600;letter-spacing:.18em}
+h1,h2,h3,p,figure{margin:0}h1,h2{font-family:"Songti SC","STSong",serif;line-height:1.35;font-weight:600}h1{font-size:clamp(44px,7vw,68px);letter-spacing:.19em;margin:8px 0 20px}h2{font-size:clamp(24px,4vw,31px);margin-bottom:18px}h3{font-size:18px;margin:22px 0 6px}p+p{margin-top:10px}b,strong{font-weight:600}small,figcaption,footer{font-size:13px;color:var(--muted)}small{letter-spacing:.09em}figcaption{text-align:center;margin-top:7px}
+section,header{padding:36px 0;border-bottom:1px solid var(--line);scroll-margin-top:6px}.two{display:grid;grid-template-columns:1fr minmax(235px,36%);gap:36px;align-items:center}.lead{font-size:20px;line-height:1.65;margin-bottom:16px}
+img{display:block;max-width:100%;border-radius:17px;margin:auto}.phone{max-width:220px;box-shadow:0 0 0 1px #d3d7d1;border-radius:27px}
+aside{background:#e3eee6;padding:15px 19px;border-radius:13px;margin-top:18px;color:#1b5244}ol,ul{padding-left:1.35em;margin:10px 0}li{padding:3px 0 3px 3px}li::marker{color:var(--accent);font-weight:600}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}th,td{border-bottom:1px solid var(--line);padding:8px;text-align:left}th{color:var(--accent);font-weight:500}
+summary{cursor:pointer;font-weight:600;color:var(--accent)}details{border-bottom:1px solid var(--line);padding:12px 0}details p{margin-top:8px}details img{margin-top:16px}footer{padding-top:21px}code{overflow-wrap:anywhere;font-size:.91em}
+@media(max-width:650px){body{font-size:15px}nav{gap:9px 16px}.two{grid-template-columns:1fr;gap:20px}section,header{padding:27px 0}figure{max-width:280px;margin:auto}th,td{padding:8px 3px}small{font-size:12px}}
+@media print{body{padding:0;background:white;font-size:12pt}nav{display:none}section,header{break-inside:avoid;padding:16px 0}summary{display:none}}
+</style>
+<nav><strong>须臾</strong><a href="#edit">补记时间</a><a href="#handoff">跨设备记录</a><a href="#connect">手机接力</a><a href="#gps">定位补记</a><a href="#ios">原生版</a><a href="#review">统计分析</a></nav>
+<header class="two">
+<div><small>Mac 1.2.6　/　iPhone 1.2.5　　使用指南</small><h1>须臾</h1>
+<p class="lead">切换活动的那一刻，记下时间。<br>剩下的交给须臾。</p>
+<p>点 Mac 顶部菜单栏里的须臾图标，选「工作」开始。右击活动还能选「研发」「会议」等标签。出门时在手机上点「通勤」，到家点「生活」。每次切换都会结束上一段。</p>
+<p>计时中，Mac 顶部默认显示活动图标和已用时长。点开就能看活动名称、开始时间和备注。暂停时只显示时钟图标。想换一种样式，可以到「设备 → 菜单栏 → 显示内容」选择并预览。</p>
+<p>顶部数字是当前活动持续的小时和分钟。下方「今日累计」只统计今天已记录的时长，灰色空白可以稍后补记。点计时旁的暂停键停止记录。</p>
+<p>右击 Mac 菜单栏图标打开「时间线」。iPhone 上点「今天」。点日期选另一天，点「时段明细」里的一行就能补记或调整。查看过去的某一天时，今天的计时照常继续。</p>
+</div>
+<figure><img src="Images/panel-focus.png" alt="Mac 菜单栏示例，当前工作已持续 1 小时 36 分钟，今天累计工作 4 小时 56 分钟"><figcaption>当前这段工作 1 小时 36 分，全天工作累计 4 小时 56 分。</figcaption></figure>
+</header>
+<details><summary>查看 Mac 时间线</summary><p>左侧按时间倒序排列，右侧汇总所选日期的用时。示例中上午工作 3 小时 20 分钟，下午这一段工作 1 小时 36 分钟，全天工作合计 4 小时 56 分钟。</p><img src="Images/day.png" alt="须臾时间线示例，左边为当天的时段明细，右边为按活动汇总的时间分布"></details>
+<section id="edit" class="two">
+<div><small>随时补记</small><h2>把刚才那段时间补上</h2>
+<p>在 Mac 菜单栏点「补记」，或在 iPhone 的「今天」点右上角的加号。点活动名称切换分类，点大号数字改开始或结束时间。</p>
+<p>比如 08:40 刚开完半小时会议，先把结束时间设为 08:40，点「30 分钟」再点「会议」。确认 08:10 至 08:40 后保存。快捷时长始终保留结束时间，向前计算开始时间。</p>
+<p><b>调时分</b>　左边调小时，右边调分钟。Mac 可以滚动、拖动、点选或直接输入数字。iPhone 上下滑动滚轮。点「完成」只更新草稿，点「取消」放弃这次调时。</p>
+<p><b>换一天</b>　点左上角的日历，可移动整段，或单独选「仅开始」「仅结束」。调时分或点「现在」会保留选定的日期。</p>
+<aside>保存会覆盖所选区间，当前计时继续。想调整一整段的边界时，直接在时间线点那一段。误操作可以点弯箭头撤销。</aside>
+</div><figure><img src="Images/entry.png" alt="补记工作，08:10 至 08:40，选中 30 分钟"><figcaption>Mac 补记时间 · 示例记录</figcaption></figure></section>
+<details><summary>查看时间滚轮与跨夜示例</summary>
+<p>两列数字各自循环。分钟从 59 滚到 00 时，小时不变。若想在原时间上加减几分钟，用滚轮下方的快捷按钮。比如 23:58 点「＋5 分」，结束时间就会变成次日 00:03。</p>
+<figure><img src="Images/clock.png" alt="Mac 补记 11:42 到 12:12，滚轮选中了 11 点 42 分"><figcaption>Mac 补记窗口与时间滚轮</figcaption></figure>
+<div class="row"><figure><img class="phone" src="Images/iphone-clock.png" alt="iPhone 时间面板中独立的小时和分钟滚轮"><figcaption>iPhone 上调时分</figcaption></figure><figure><img class="phone" src="Images/iphone-clock-date.png" alt="iPhone 左上角日历里的仅结束选项，原时段跨午夜"><figcaption>在日历中单独调整结束日期</figcaption></figure></div></details>
+<section id="merge" class="two">
+<div><small>短时段合并</small><h2>误点几分钟，时间去了哪里？</h2>
+<p>例如 08:37 从工作切到通勤，08:40 又切回工作，这 3 分钟归回工作。若改切用餐，用餐仍从 08:40 开始。计时中的活动立即显示，结束后才会判断。<b>少于 5 分钟会合并，满 5 分钟就保留。</b></p>
+<p>手动补记、确认后的通勤和中途办事也遵守这条规则。保存前会提示归到哪一项。短通勤并回原活动时，到达后选择的状态仍会生效。点时间线边的「已合并」可查看去向。</p>
+<p>同一活动内换标签会连续计算。跨午夜先算整段时长，再分到各天。前面没有相邻活动时保留第一段，暂停期间仍为空白。</p>
+<aside>历史时间线与统计也会按此规则重算，原始记录保留。另一端的新记录或一次撤销都可能改变结果。</aside>
+</div><figure><img src="Images/entry-short.png" alt="三分钟通勤将并入工作，保存后可撤销"><figcaption>手动补记 · 保存前可见合并结果</figcaption></figure></section>
+<section id="handoff" class="two">
+<div><small>跨设备记录</small><h2>新活动开始，上一段就结束</h2>
+<p>Mac 上正在工作，合盖后 18:05 用手机开始通勤。即使 20:00 才开盖，收到记录后，工作也会在 18:05 结束。反过来，手机上开始通勤，到了公司在 Mac 上点工作，通勤就截止在点工作的那一刻。</p>
+<p>两台设备暂时连不上时，先各自记。重连后按<b>活动开始时间</b>排列。开盖和刷新不会写入活动。两端离线补记有重叠，较早的一段会在下一项开始时截断。新活动结束后没有后续记录的部分留空。点「时间线 → 跨设备记录」可看详情。</p>
+<p>例如 Mac 补了 09:00–12:00 的工作，手机补了 10:30–11:00 的通勤。即使 Mac 最后保存，工作也只算 90 分钟，通勤算 30 分钟。</p>
+<aside>先截断，再合并不足 5 分钟的活动。原始记录保留。两端都能看到记录后，主动修改某一段仍按选定范围保存。两端原生版请更新至 1.2.2 或以上。</aside></div>
+<figure><img class="phone" src="Images/iphone-handoff.png" alt="跨设备时间线，Mac 工作从原定 12 点提前到 10 点半结束"><figcaption>iPhone 模拟器 · 展开跨设备记录</figcaption></figure>
+</section>
+<section id="connect"><small>01　/　先连接</small><h2>手机在手，Mac 可以合盖</h2>
+<p>如果已安装 iPhone 原生版，可直接使用<a href="#ios">原生版</a>和附近同步。使用系统「快捷指令」时，Mac 与 iPhone 使用同一个 Apple 账号，打开 iCloud 云盘，并分别开启「快捷指令」的 iCloud 同步。</p>
+<aside><b>从源码生成指令</b>　公开源码只包含模板生成工具。在 Mac 工程根目录运行 <code>python3 Tools/shortcuts.py</code> 可先检查本地模板。确认愿意将空白模板提交 Apple 签名后，再运行 <code>python3 Tools/shortcuts.py --sign</code>。从 <code>dist/快捷指令</code> 发送需要的指令，或重新运行 <code>./Tools/mac.sh</code> 将它们放入 Mac 应用。</aside>
+<aside><b>如果看到「iCloud 空间已满」</b>　云端尚未收到最新记录。已装原生版时，直接使用下方「附近同步」。只有快捷指令时，可从 Mac「设备 → iPhone 快捷指令 → 查看可导入的指令」把需要的文件隔空投送到 iPhone。先在手机「文件 → iCloud 云盘 → 快捷指令」中确认有 Xuyu 文件夹，缺少时手动新建。运行联通测试，确认手机的 inbox.txt 已写入。手机无法写入时，请先恢复云盘可用空间或改用原生版。</aside>
+<ol>
+<li>在 iPhone「快捷指令」中搜索<b>须臾</b>。如果还没出现，可以隔空投送，或在云盘同步正常后打开「文件 → iCloud 云盘 → 快捷指令 → Xuyu → 安装」，轻点所需的 <code>.shortcut</code> 文件并添加。已有同名指令时可以跳过。</li>
+<li>运行<b>「须臾·联通测试」</b>，按系统提示允许访问指定文件。在 Mac「设备」的 iCloud 云盘一行点「刷新」或「重试」，检查「联通测试」是否更新到手机刚才运行的时间。这个操作不会写入活动。</li>
+<li>在手机上运行「须臾·今日」，核对回传的 Mac 快照和测试时间。Mac 睡眠时，快照会停在上次更新时间。</li>
+<li>把<b>「须臾·通勤」</b>放到主屏幕或快捷指令小组件。其余活动通过「须臾·切换」选择。工作、生活和暂停也有各自的单独指令。</li>
+</ol>
+<aside><b>合盖后的记录按手机操作时间算。</b> 例如 18:05 在手机上切到通勤，18:50 切到生活，20:00 才打开 Mac。云盘同步完成后，这段通勤应为 45 分钟。先运行下一次真实的通勤来核对，避免写入虚构的活动。</aside>
+<details><summary>设备页上的两个时间怎么看？</summary>
+<p>「联通测试」是快捷指令测试的时间。「最近收到」按其他设备产生记录的时间显示，包括导入的记录。仅有一次联通测试时，活动时长不会变化。</p>
+<p>「尚未上传」表示 iCloud 还没有确认接收。请先检查账号与网络，再点「重试」。点 iCloud 云盘这一行，查看完整原因和目录，也能在这里重新选择文件夹或暂停同步。暂停会保留两边的记录。</p>
+<figure><img src="Images/devices.png" alt="设备与同步页，显示示例状态尚未上传及重试按钮"><figcaption>Mac 设备页 · 模拟上传异常</figcaption></figure></details>
+<h3>附近同步 · 原生版</h3>
+<p>在可信的同一局域网内打开两端的须臾。Mac「设备 → 附近同步 → 开启并配对」。手机「设备 → 扫描 Mac 配对码」，核对两边显示的八位编号后点「确认配对」。按需允许本地网络与相机。无法扫码时，展开手机上的「附近同步」，点「粘贴配对码」。配对码可以访问全部账本，请勿分享。</p>
+<p>手机外出时保存在本机。回到 Mac 旁唤醒 Mac 并在手机打开须臾，点「现在同步」。核对两端的「最近成功」和活动时间。附近同步只连接两台原生应用，不会直接读取另一台设备的快捷指令文件。展开「附近同步」可以关闭并解除配对。使用新码时在两端重新配对。</p>
+<h3>隔空投送 · 文件导入</h3>
+<p>快捷指令在手机写入成功后，打开「文件 → iCloud 云盘 → 快捷指令 → Xuyu」，长按 <code>inbox.txt</code>，共享给自己的 Mac。Mac「须臾 → 设备 → 文件传递与备份 → 导入记录」选择收到的文件并核对新增条数。若只含联通测试，会显示测试时间。原生版可在同一位置导出和导入完整 JSON 账本。文件中包含私人备注，请妥善保管。</p>
+<details><summary>手机看不到指令，或两端时间不一致</summary>
+<p>「快捷指令」的 iCloud 同步负责传递指令本身，iCloud 云盘负责传递记录。检查 iPhone 的「设置 → App → 快捷指令」和 Mac「快捷指令 → 设置」。两边都要能看到云盘中同一个 Xuyu 文件夹。首次使用可将该文件夹设为保留下载。</p>
+<p>Mac 唤醒后会刷新，运行中约每 20 秒检查一次。云盘传输可能更慢。状态栏的「云盘读写」表示本机访问了文件夹。「联通测试」只确认测试消息到了。核对实际同步时，看「最近收到」，再对照两端同一活动的起止时间。看到「仍在等待云盘访问」时，检查 Mac 的访问提示，或点「设备 → iCloud 云盘 → 重新选择文件夹」，选择「快捷指令 → Xuyu」。出现错误时保留原文件，不要清空文件夹。</p>
+</details></section>
+<section id="gps"><small>02　/　按需开启</small><h2>遗漏一段通勤，先核对再入账</h2>
+<p>选择以下一种方式。只靠到达与离开不能判断途中做了什么，所以每次建议都等你确认。</p>
+<h3>已经装好 iPhone 原生版</h3>
+<p>在「设备」中展开「定位补记」，在家和公司分别点一次「设为当前位置」。先用默认 180 米半径，两个区域不能重叠。打开「监测到达和离开」，按需允许「始终」使用位置、精确位置和待核对通知。看到「监测中」后即可试用。关闭监测，手动计时仍可使用。</p>
+<h3>只用系统快捷指令</h3>
+<p>请在 iPhone 的「快捷指令 → 自动化 → ＋」中分别配置下列触发条件，选择实际地点，关联对应指令。如果系统提供「立即运行」，可按需开启。只需上下班其中一程时，设置同一方向的两个触发条件即可。</p>
+<table><thead><tr><th>方向</th><th>手机位置触发条件</th><th>运行指令</th></tr></thead>
+<tbody><tr><td>上班</td><td>离开家</td><td>须臾·离开家</td></tr>
+<tr><td></td><td>到达公司</td><td>须臾·到达公司</td></tr>
+<tr><td>下班</td><td>离开公司</td><td>须臾·离开公司</td></tr>
+<tr><td></td><td>到家</td><td>须臾·到家</td></tr></tbody></table>
+<p>这四条地点指令仅用于触发。日常手动切换请用「通勤」「工作」「生活」。两种方式同时开可能产生重复地点事件。</p>
+<p>在 Mac 打开「待核对」，在 iPhone 点「核对」。先看出发地、到达地、时间和原记录。行程无误时点绿色按钮确认，路过时可点「忽略」。忘记切换的空白时段可以单独补记。</p>
+<aside>例如 18:05 离开公司，18:50 到家，途中买菜 10 分钟。点「调整时段」，开启「中途办事」并选起止时间，便可把 35 分钟记入通勤、10 分钟计入生活。若到达后也忘了切换，可一并指定到达后的状态。</aside>
+<details><summary>查看 iPhone 行程核对</summary><img class="phone" src="Images/iphone-review.png" alt="iPhone 上从公司到家的 45 分钟通勤建议和今天的空白时段"></details>
+<details><summary>何时会生成建议？</summary><p>最近 7 天，家和公司之间的两次相反到离事件间隔 2 分钟到 4 小时，才会产生候选。折返、太短或太长、已有人工修订、途中多次切换等情形会跳过。地点事件存在误差或延迟，缺一端时仍可在时间线上直接补记。确认后若收到通勤中途的手动切换，保留切换前的路程，后面的通勤及自动到达切换不再生效。</p><img src="Images/review.png" alt="通勤候选的核对页面示例"></details>
+</section>
+<section id="ios" class="two"><div><small>03　/　可选</small><h2>在 iPhone 上使用完整时间线</h2>
+<p>手机原生版支持双向编辑、统计、常用地点、主屏幕小组件和锁屏通勤入口。使用 Xcode 安装时需要手机本人配对及签名。</p>
+<ol><li>解锁 iPhone，连接 Mac 并确认信任。在 Xcode 的 Settings → Accounts 或 Apple Accounts 中登录 Apple 账号。按设备提示启用开发者模式。</li>
+<li>先把 <code>Config/Signing.local.xcconfig.example</code> 复制为 <code>Config/Signing.local.xcconfig</code>，填写自己的应用标识和团队编号。打开工程 <code>Xuyu.xcodeproj</code>。为 <code>Xuyu</code> 和 <code>XuyuQuick</code> 两个目标选择同一个签名团队。选择自己的 iPhone，按 ⌘R。</li>
+<li>手机可用附近同步扫码连接。若使用云盘，打开「须臾 → 设备 → 选择 Xuyu 文件夹」，选中「iCloud 云盘 → 快捷指令 → Xuyu」本身，别选下级的「安装」。核对最近记录后再设置定位。</li></ol>
+<p>项目根目录的 <code>安装到iPhone.command</code> 可以检查真机和签名。未配置时会打开 Xcode。配置完整且只有一台已配对的真机在线时，会使用工程现有签名构建并安装。</p>
+<p>普通 Apple 账号用 Personal Team 安装的描述文件有效期为 7 天。到期后用原工程、相同账号和标识重新安装。请保留原 App 及记录。使用系统快捷指令不依赖这份描述文件。</p></div>
+<figure><img class="phone" src="Images/iphone.png" alt="iPhone 须臾首页"><figcaption>iPhone 模拟器 · 首次打开</figcaption></figure></section>
+<section id="review"><div class="two"><div><small>04　/　统计分析</small><h2>时间花在哪里了？</h2>
+<p>iPhone 原生 App 点底部的<b>「统计」</b>。Mac 点菜单栏「须臾 → … → 统计分析」，或在须臾窗口按 ⌘2。还没开始记录时，点「查看示例统计」试用。示例不会写入账本或同步。</p>
+<p><b>看趋势</b>　切换日、周、月、年，左右箭头翻页。点日期可跳转或回到今天。蓝色是工作，橙色是通勤。点标题切换活动。点一根柱子，时长和环图都会切到这个时段，再点一次返回合计。</p>
+<p><b>看分布</b>　环图按已记录时间计算占比。点「全部」展开各项用时，点活动名称可查看它的趋势。记录率只看已经过去的时间。周、月、年视图点「未记录」，能找到最近有空白的一天。</p>
+<p><b>看规律</b>　例如一周工作 40 小时，只有 5 天记过工作，日均工作就按 8 小时显示。通勤按连续时段计算，跨午夜或切换标签仍算一段，中途办事会把通勤分成两段。在「用时最多」查看当天明细。</p>
+</div><figure><img class="phone" src="Images/analytics-week.png" alt="iPhone 按周统计工作、通勤和其他活动"><figcaption>iPhone 模拟器 · 示例数据</figcaption></figure></div>
+<aside><b>先看记录率，再看变化。</b> 进行中的一周只比较到上周相同的星期和时刻。有漏记时只列出上周同期记了多久，没有可比日期或历史时不显示差值。</aside>
+<p><b>补齐漏记</b>　统计有空白时，可在时间线点一段空白，也可以<a href="#edit">手动补记</a>。长按手机活动按钮或右击 Mac 活动按钮，可以加「研发」「会议」等标签。</p>
+<p><b>导出明细</b>　统计页右上角可以导出所选周期的 CSV。文件包含该周期内所有活动与备注，当前周期截止到此刻。示例模式不能导出。</p>
+<details><summary>查看 Mac 统计分析</summary><img src="Images/week.png" alt="Mac 的双栏统计、时间分布、活动规律和标签用时"></details>
+<details><summary>查看 iPhone 月统计和每周明细</summary><div class="row"><figure><img class="phone" src="Images/analytics-month.png" alt="iPhone 深色模式月趋势"><figcaption>月趋势 · 深色模式</figcaption></figure><figure><img class="phone" src="Images/analytics-detail.png" alt="日均工作、每段通勤和每日节奏"><figcaption>向下滚动查看规律</figcaption></figure></div></details>
+<details><summary>数据保存在哪里？</summary>
+<p>Mac 本地账本保存在 <code>~/Library/Application Support/Xuyu/journal-v1.json</code>。手机原生版先写本地，开启同步后再合并。云盘的 Xuyu 文件夹包含各端的事件、修订、标签和地点事件名及时间，属于私人记录，请勿公开共享。暂停同步只停止该 App 后续的交换。运行云盘快捷指令仍会向文件夹写入。</p>
+<p>原生版把家和公司的坐标保存在手机本地，不记录沿途轨迹。使用系统自动化时，位置由系统管理。菜单栏「设备」里可以按需启用「登录 Mac 时打开须臾」。</p></details></section>
+<footer>Apple 使用说明　<a href="https://support.apple.com/zh-cn/guide/shortcuts/apdb3a4240b0/ios">同步快捷指令</a>　<a href="https://support.apple.com/zh-cn/guide/shortcuts/apd8ebfc4e8e/ios">行程触发条件</a>　<a href="https://developer.apple.com/help/account/basics/about-your-developer-account/">个人团队的签名期限</a></footer>
+</html>
